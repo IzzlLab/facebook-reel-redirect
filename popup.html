@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>Auto Redirect for Facebook reels</h1>
+            <p>Automatically convert Watch URLs into Reel URLs.</p>
+        </div>
+
+        <div class="card">
+
+            <div class="setting">
+
+                <div>
+                    <div class="title">Auto Redirect</div>
+                    <div class="subtitle">
+                        Redirect Facebook Watch pages automatically
+                    </div>
+                </div>
+
+                <label class="switch">
+                    <input type="checkbox" id="enabled">
+                    <span class="slider"></span>
+                </label>
+
+            </div>
+
+            <hr>
+
+            <div class="setting">
+
+                <div>
+                    <div class="title">Saved Videos Only</div>
+                    <div class="subtitle">
+                        Only redirect URLs with ref=saved or saved video
+                    </div>
+                </div>
+
+                <label class="switch">
+                    <input type="checkbox" id="savedOnly">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+
+        <div class="status">
+
+            <span id="dot"></span>
+
+            <div>
+
+                <div id="statusText">Running</div>
+
+                <small id="statusSub">
+                    Watching Facebook tabs
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="popup.js"></script>
+
+</body>
+
+</html>
